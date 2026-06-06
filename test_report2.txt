@@ -1,0 +1,41 @@
+========================================
+   FASTQ Error Correction Report        
+========================================
+
+--- Correction Parameters ---
+K-mer size (k): 11
+Frequency threshold: 2
+
+--- K-mer Statistics ---
+Distinct k-mers: 12
+Total k-mer occurrences: 1764
+Average k-mer frequency: 147.00
+
+--- Read Counts ---
+Reads before correction: 52
+Reads after correction:  52
+Change: no change
+
+--- Base Counts ---
+Total bases before: 2284
+Total bases after:  2284
+Corrected bases:    0
+
+--- Quality Metrics (Before) ---
+Q20 bases: 2282 (99.91%)
+Q30 bases: 2282 (99.91%)
+Average quality: 39.96
+GC content: 0.09%
+
+--- Quality Metrics (After) ---
+Q20 bases: 2282 (99.91%)
+Q30 bases: 2282 (99.91%)
+Average quality: 39.96
+GC content: 0.09%
+
+--- Quality Improvements ---
+Q20 ratio change: +0.00%
+Q30 ratio change: +0.00%
+Average quality change: +0.00
+
+========================================

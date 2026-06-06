@@ -1,0 +1,15 @@
+[package]
+name = "fastq-corrector"
+version = "0.1.0"
+edition = "2021"
+description = "A FASTQ error correction tool using k-mer voting strategy"
+authors = ["Bioinformatics Toolkit"]
+
+[[bin]]
+name = "fastq-corrector"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+rustc-hash = "2.0"
+rayon = "1.10"
